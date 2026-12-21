@@ -39,15 +39,11 @@ redirect_from:
 
 # ℹ️ About me
 
-Junpei Huang received my Ph.D. degree at the School of Microelectronics, University of Science and Technology of China (USTC), supervised by Prof. [Yinhe Han](https://scholar.google.com/citations?user=t40cM-4AAAAJ&hl=zh-CN&oi=sra). He works closely with Prof. [Ying Wang](https://scholar.google.com/citations?user=5LoFPSQAAAAJ&hl=zh-CN&oi=ao), Associate Prof. [Haobo Xu](https://ieeexplore.ieee.org/author/37087137171) and Associate Prof. [Yiming Gan](https://scholar.google.com/citations?user=d-1MZhIAAAAJ&hl=zh-CN&oi=ao). During his Ph.D. studies, he has conducted research at Center for Intelligent Computing Systems, National Key Laboratory of Processors, Institute of Computing Technology, Chinese Academy of Sciences (CICS@ICT, CAS) as a joint PhD student.
+Junpei Huang is currently a Post-Doc Fellow in Hong Kong University of Science and Technology (HKUST). He received Ph.D. degree at the School of Microelectronics, University of Science and Technology of China (USTC), supervised by Prof. [Yinhe Han](https://scholar.google.com/citations?user=t40cM-4AAAAJ&hl=zh-CN&oi=sra). He works closely with Prof. [Ying Wang](https://scholar.google.com/citations?user=5LoFPSQAAAAJ&hl=zh-CN&oi=ao), Associate Prof. [Haobo Xu](https://ieeexplore.ieee.org/author/37087137171) and Associate Prof. [Yiming Gan](https://scholar.google.com/citations?user=d-1MZhIAAAAJ&hl=zh-CN&oi=ao). During his Ph.D. studies, he has conducted research at Center for Intelligent Computing Systems, National Key Laboratory of Processors, Institute of Computing Technology, Chinese Academy of Sciences (CICS@ICT, CAS) as a joint PhD student.
 
 He has been deeply involved in the design and testing of the Dadu-Eye deep-learning edge processor, funded by the CAS Strategic Priority Research Program, as well as the design and validation of the “Zhejiang” Big Chip, supported by National Key Research and Development Program of China.
 
-His research interest includes multi-chiplet memory architecture design, with an emphasis on cache coherence, IO chiplets, and scalable memory subsystems. He has published about 9 papers on chiplet designs and AI accelerators
-<a href="https://scholar.google.com/citations?user=R6GxAr0AAAAJ&hl=zh-CN" target="_blank" rel="noopener" style="text-decoration:none;">
-  📚
-</a>
-and has 4 papers under review.
+His research interest includes AI chip design and multi-chiplet memory architecture design, with an emphasis on cache coherence, IO chiplets, and scalable memory subsystems. He has published about at least 10 papers on chiplet designs and AI accelerators.
 
 # 📖 Educations
 - 2016.09 - 2020.07, **University of Electronic Science and Technology of China (UESTC)**, Chengdu, Sichuan, China
